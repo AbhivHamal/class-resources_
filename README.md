@@ -1,4 +1,9 @@
-# class-resources_
+# Class Resources
 
-STUDY TIP
+## Study Tips
+- Take notes during lectures
+- Review material weekly
 
+## Useful Links
+- [Course website]
+- [Library resources]
